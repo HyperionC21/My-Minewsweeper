@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minesweeper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span>Minesweeper</span>
+    </div>
+    <div class="menu-bar">
+      <span class="menu-item" id="menu-game">Game ▾</span>
+      <div class="dropdown" id="dropdown-game">
+        <div class="dropdown-item" data-action="new">New Game</div>
+        <div class="dropdown-separator"></div>
+        <div class="dropdown-item" data-action="beginner">Beginner (9×9, 10 mines)</div>
+        <div class="dropdown-item" data-action="intermediate">Intermediate (16×16, 40 mines)</div>
+        <div class="dropdown-item" data-action="expert">Expert (30×16, 99 mines)</div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="status-bar">
+        <div class="counter" id="mine-counter">010</div>
+        <button class="face-btn" id="face-btn" title="New Game">🙂</button>
+        <div class="counter" id="timer">000</div>
+      </div>
+      <div class="board-container">
+        <div class="board" id="board"></div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
